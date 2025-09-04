@@ -127,6 +127,7 @@ body {
 }
 
 .gallery {
+  margin-bottom: 230px;
 }
 
 .gallery__inner-big {
@@ -207,11 +208,129 @@ body {
   color: #fff;
 }
 
-@keyframes SlideToLeft {
-  from {
-    margin-left: 0;
-  }
-  to {
-    margin-left: -235px;
-  }
+.rating {
+  margin-bottom: 233px;
+}
+
+.rating__inner {
+  display: flex;
+  gap: 68px;
+}
+
+.rating__img {
+}
+
+.rating__desc {
+  color: #0f1f1c;
+}
+
+.rating__title {
+  max-width: 565px;
+  margin-bottom: 35px;
+
+  font-size: 45px;
+}
+
+.rating__author {
+  margin-bottom: 60px;
+
+  display: flex;
+  align-items: center;
+  gap: 33px;
+}
+
+.rating__author__avatar {
+}
+
+.rating__author__desc {
+}
+
+.rating__author__name {
+  margin-bottom: 10px;
+
+  font-size: 33px;
+}
+
+.rating__author__location {
+  font-weight: 400;
+  font-size: 25px;
+  opacity: 0.5;
+}
+
+.rating__text {
+  margin-bottom: 30px;
+
+  max-width: 491px;
+
+  font-size: 22px;
+  opacity: 0.5;
+}
+
+.rating__grade {
+  display: flex;
+  gap: 10px;
+}
+
+.rating__grade-star {
+}
+
+.sign {
+  margin-bottom: 135px;
+}
+
+.sign__inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 115px 0;
+
+  background-color: #ffffff;
+  border-radius: 60px;
+
+  text-align: center;
+  color: #0f1f1c;
+}
+
+.sign__inner::before {
+  content: url("../images/sign/sign-part-bottom.svg");
+  position: absolute;
+  bottom: 55px;
+  left: 75px;
+}
+
+.sign__inner::after {
+  content: url("../images/sign/sign-part-top.svg");
+  position: absolute;
+  top: 55px;
+  right: 75px;
+}
+
+.sign__title {
+  margin-bottom: 30px;
+  max-width: 519px;
+
+  z-index: 2;
+
+  font-size: 45px;
+}
+
+.sign__text {
+  margin-bottom: 60px;
+
+  font-size: 30px;
+  font-weight: 400;
+  opacity: 0.5;
+}
+
+.sign__button {
+  padding: 25px 55px;
+  background: linear-gradient(172deg, #ff7b4e 0%, #ff584e 100%);
+  border-radius: 27px;
+
+  z-index: 2;
+
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff;
 }
